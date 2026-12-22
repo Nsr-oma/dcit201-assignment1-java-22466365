@@ -42,7 +42,9 @@ PS C:\Users\USER\OneDrive\Documents\DCIT201-LAB1-22466365\dcit201-assignment1-ja
 
 ### Answer
 
-TODO
+There is no `setBalance()` because every change to the balance must pass through `deposit`, `withdraw` or `transfer`, which validate the amount and, where the rules require it, the PIN and `DAILY_LIMIT`, and update `transactionCount`. A public setter would let outside code set a negative balance or create money without any of those checks. There is no `getPin()` because the PIN is the wallet's secret. If any class could read it, anyone could authorise withdrawals or transfers for the owner, and the PIN would no longer protect the wallet.
+
+If `balance` were public, any code could write `wallet.balance -= 10000;`. That would skip the PIN check, the overdraft check and the daily limit, and `transactionCount` would not change, so the balance would no longer match the transaction history. Code could also assign an impossible value such as `-500.0` or `Double.NaN`, which would break comparisons and later transfers. Keeping `balance` private means the rules in my methods cannot be bypassed.
 
 ---
 
