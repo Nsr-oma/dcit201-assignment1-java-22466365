@@ -23,7 +23,21 @@ java WalletTest
 ### Output
 
 ```
-TODO
+Valid deposit (6000): true
+Invalid deposit (-50): false
+Invalid deposit (0): false
+Withdraw with wrong PIN (200): false
+Valid withdraw (500): true
+Transfer Ama -> Kwame (1000): true
+Withdraw larger than balance (99999): false
+Withdraw exceeding daily limit (3600): false
+Change PIN with wrong old PIN: false
+Change PIN with valid old PIN: true
+Caught invalid phone number: Phone number must be 10 digits starting with 0.
+--- Final Wallet States ---
+Ama Mensah (024****567): GHS 4500.00 | Transactions: 3
+Kwame Boateng (055****543): GHS 1000.00 | Transactions: 1
+PS C:\Users\USER\OneDrive\Documents\DCIT201-LAB1-22466365\dcit201-assignment1-java-22466365> 
 ```
 
 ### Answer
