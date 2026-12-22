@@ -36,8 +36,7 @@ Change PIN with valid old PIN: true
 Caught invalid phone number: Phone number must be 10 digits starting with 0.
 --- Final Wallet States ---
 Ama Mensah (024****567): GHS 4500.00 | Transactions: 3
-Kwame Boateng (055****543): GHS 1000.00 | Transactions: 1
-PS C:\Users\USER\OneDrive\Documents\DCIT201-LAB1-22466365\dcit201-assignment1-java-22466365> 
+Kwame Boateng (055****543): GHS 1000.00 | Transactions: 1 
 ```
 
 ### Answer
@@ -61,25 +60,38 @@ java VehicleTest
 ### Output
 
 ```
-TODO
+Reg: GH-1234-21 | Capacity: 4
+Fare for 10 km: GHS 20.0
+Reg: GH-5678-21 | Capacity: 4 | A/C: Yes
+Fare for 10 km: GHS 24.0
+Reg: GH-9101-21 | Capacity: 12 | Route: Accra-Kumasi
+Fare for 10 km: GHS 11.0
+Reg: GH-1122-21 | Capacity: 40 | Company: Star Bus Company
 ```
 
 ### Class hierarchy
 
 ```
-TODO
+Vehicle
+├── Trotro
+├── Taxi
+└── IntercityBus
+    └── VipBus
 ```
 
 ### Compiler error
 
 ```
-TODO
+Taxi.java:18: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber() {
+                  ^
+  overridden method is final
+1 error
 ```
 
 ### Explanation
 
-TODO
-
+The compiler rejects the override in `Taxi` because `getRegistrationNumber()` is declared `final` in `Vehicle`, and Java does not allow a `final` method to be overridden. A subclass can inherit and call it, but it cannot replace its behaviour. This matters because a registration number identifies one vehicle, so no subclass should be able to change how it is reported. The error is raised at compile time, so the mistake is caught before the program runs. To fix it, remove the overriding method from `Taxi`. If subclasses ever genuinely needed to customise it, `final` would have to be removed from `Vehicle`.
 ---
 
 ## Question 3: Polymorphism (Staff Payroll)
