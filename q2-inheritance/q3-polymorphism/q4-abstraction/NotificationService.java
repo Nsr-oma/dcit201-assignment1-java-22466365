@@ -1,4 +1,6 @@
-
+// Sharon Kwakye
+// 22466365
+// The faculty sends notices to students by SMS, email and app push notification. The code that sends them should depend only on the general idea of a notification, not on how each channel works.
 
 public class NotificationService {
     import java.util.ArrayList;
