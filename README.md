@@ -107,12 +107,22 @@ java PayrollTest
 ### Output
 
 ```
-TODO
+Reg: GH-1234-21 | Capacity: 4
+Fare for 10 km: GHS 20.0
+Reg: GH-5678-21 | Capacity: 4 | A/C: Yes
+Fare for 10 km: GHS 24.0
+Reg: GH-9101-21 | Capacity: 12 | Route: Accra-Kumasi
+Fare for 10 km: GHS 11.0
+Reg: GH-1122-21 | Capacity: 40 | Company: Star Bus Company
 ```
 
 ### Answer
 
-TODO
+**Compile-time polymorphism.** In my code, compile-time polymorphism appears in `[class and method name]`, where I wrote [how many] methods with the same name but [what differs between them]. The compiler decides which one to call by looking at [what it looks at]. For example, `[call 1 from PayrollTest]` uses the version with [describe], while `[call 2]` uses the version with [describe].
+
+**Run-time polymorphism.** Run-time polymorphism appears where `[subclass names]` override `[method names]` from `Employee`. In `PayrollTest` I call these through an `Employee` reference, for example `[where it happens, such as the loop or totalPayroll]`. Java decides which version runs while the program is executing, based on [what it looks at].
+
+**Why each employee prints the correct role.** The array is declared as `Employee[]`, so the declared type of each element is [type], but each slot holds an object of a different real class, such as [two examples]. When `toString()` calls `getRole()`, Java uses the [declared type / real type of the object] to choose the method (dynamic dispatch). That is why [one concrete example from your output, such as which role an Intern prints and which method supplies it].
 
 ---
 
