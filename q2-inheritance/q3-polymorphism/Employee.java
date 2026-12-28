@@ -1,7 +1,7 @@
 // Sharon Kwakye
 // 22466365
-// A department pays four kinds of staff: salaried staff, hourly workers, sales staff on commission, and interns. The payroll code should loop over a single Employee[] array and let each object work out its own pay.
-    
+// Question 3 - Polymorphism
+
 public class Employee {
     private final String name;
     private final String staffId;
