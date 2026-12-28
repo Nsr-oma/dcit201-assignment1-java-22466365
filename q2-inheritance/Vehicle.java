@@ -1,6 +1,7 @@
 // Sharon Kwakye
 // 22466365
-// A transport company runs trotros, taxis, intercity buses and VIP buses. All vehicles have a registration number, a capacity and a base fare, but each type works out its fare differently. Use inheritance so that the shared code is written once.
+// Question 2 - Inheritance 
+
 public class Vehicle {
 
     public static final double RATE_PER_KM = 1.50;
