@@ -1,6 +1,7 @@
 // Sharon Kwakye
 // 22466365
-// A campus start-up wants a simple mobile money wallet. The balance and PIN must not be read or changed directly from outside the class. Every change must go through methods that check the rules.
+// Question 1 - Encapsulation
+
 public class WalletTest {
      public static void main(String[] args) {
         MoMoWallet ama = new MoMoWallet("Ama Mensah", "0241234567", "1234");
