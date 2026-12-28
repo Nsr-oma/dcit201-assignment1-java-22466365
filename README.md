@@ -1,12 +1,12 @@
 # dcit201-assignment1-java-22466365
 
-Sharon Kwakye
-22466365
-https://github.com/Nsr-oma/dcit201-assignment1-java-22466365.git
+STUDENT NAME: Sharon Kwakye
+STUDENT ID: 22466365
+REPOSITORY: https://github.com/Nsr-oma/dcit201-assignment1-java-22466365.git
 
 ## AI tool statement
 
-TODO
+I used Claude to plan the order of work, explain concepts and compiler errors, help with VS Code, Git and running the programs, suggest commit messages, give the README layout and review some code and output. It also showed short example snippets and suggested changes to my code.
 
 ---
 
@@ -107,13 +107,24 @@ java PayrollTest
 ### Output
 
 ```
-Reg: GH-1234-21 | Capacity: 4
-Fare for 10 km: GHS 20.0
-Reg: GH-5678-21 | Capacity: 4 | A/C: Yes
-Fare for 10 km: GHS 24.0
-Reg: GH-9101-21 | Capacity: 12 | Route: Accra-Kumasi
-Fare for 10 km: GHS 11.0
-Reg: GH-1122-21 | Capacity: 40 | Company: Star Bus Company
+===== EMPLOYEE DETAILS =====
+Staff ID: EMP001 | Name: Kwame | Role: Salaried | Pay: GHS 5000.0
+Staff ID: EMP002 | Name: Ama | Role: Hourly | Pay: GHS 3500.0
+Staff ID: EMP003 | Name: John | Role: Commission | Pay: GHS 4500.0
+Staff ID: EMP004 | Name: Akosua | Role: Intern | Pay: GHS 1200.0
+
+===== TOTAL PAYROLL =====
+Total Payroll: GHS 14200.0
+
+===== BONUS CALCULATIONS =====
+10% Bonus for Kwame: GHS 500.0
+15% Bonus for Kwame: GHS 750.0
+
+===== EMPLOYEE DESCRIPTIONS =====
+Kwame is on a fixed monthly salary.
+Ama worked 170.0 hours.
+John made sales of GHS 50000.0.
+Akosua is on a fixed amount of GHS 1,200.
 ```
 
 ### Answer
@@ -139,15 +150,22 @@ java NotificationTest
 ### Output
 
 ```
-TODO
-```
+=== Sending All Notifications ===
+Channel: SMS | Recipient: 0241234567 | Message: Reminder: Tuition balance is d... | Cost: GHS 0.05
+Channel: SMS | Recipient: 0205551234 | Message: Faculty Notice: Final-year pro... | Cost: GHS 0.1
+Channel: Email | Recipient: ama.mensah@st.ug.edu.gh | Message: Your semester transcript and c... | Cost: GHS 0.0
+Channel: PUSH | Recipient: tok_a1b2c3d4e5f6 | Message: New announcement in CS 302: La... | Cost: GHS 0.0
+Failed: Invalid recipient for SMS
+Failed: Invalid recipient for Email
+Failed: Invalid recipient for PUSH
+Total Cost (valid notifications): GHS 0.15
 
-### Compiler error
-
-```
-TODO
+=== Scheduling All Eligible Notifications ===
+SMS scheduled for 2026-12-28 09:00
+SMS scheduled for 2026-12-28 09:00
+Email scheduled for 2026-12-28 09:00
 ```
 
 ### Answer
 
-TODO
+We went through the 4 Core Java OOP Pillars with implementation, test and compiler-error explanation. For Encapsulation we looked at MoMoWallet and WalletTest (private/finals, validation, rolling back of transactions, masking the phone # and why setBalance(), getPin() and public balance are not safe). We then looked at Inheritance via Vehicle (Trotro, Taxi, IntercityBus, VipBus), VehicleTest, a README hierarchy diagram and the error for overriding final getRegistrationNumber(). We then did Polymorphism (compile time versus run-time) and then Abstraction (Notification, Schedulable, channels, NotificationService, NotificationTest) and why Notification cannot be instantiated.
